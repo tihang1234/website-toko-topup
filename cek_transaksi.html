@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cek Transaksi - Toko TopUp</title>
+  <link rel="stylesheet" href="style.css"> </head>
+<body>
+
+  <div class="app-container">
+    
+    <header class="header">
+      <button id="btn-menu" class="hamburger">☰</button>
+      <h1 id="judul-header">Cek Transaksi</h1>
+      <div style="width: 30px;"></div> </header>
+
+    <div class="overlay" id="overlay"></div>
+    <nav class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <h3>Menu Toko</h3>
+        <button id="btn-tutup">✖</button>
+      </div>
+      <ul class="sidebar-menu">
+        <li><a href="index.html">🏠 Beranda</a></li>
+        <li><a href="cek_transaksi.html">🧾 Cek Transaksi</a></li>
+        <li><a href="cek_token.html">⚡ Cek Token</a></li>
+        <li><a href="login.html">👤 Login / Daftar</a></li>
+      </ul>
+    </nav>
+
+    <section class="section-card" style="margin-top: 20px;">
+      <h2>Lacak Pesananmu</h2>
+      <p style="font-size: 13px; color: #7a8c99; margin-bottom: 15px;">
+        Masukkan nomor Invoice (Pesanan) untuk mengecek status top-up kamu.
+      </p>
+      
+      <input type="tel" class="input-hp" placeholder="Contoh: INV-123456" style="margin-bottom: 15px;">
+      
+      <button class="btn-beli" style="width: 100%;">Cek Sekarang</button>
+    </section>
+
+  </div>
+
+  <script>
+        // ==========================================
+    // SINKRONISASI DARK MODE DARI HALAMAN UTAMA
+    // ==========================================
+    const temaTersimpan = localStorage.getItem('tema-toko');
+    
+    // Jika di memori tertulis 'gelap', langsung pakaikan jaket dark-mode!
+    if (temaTersimpan === 'gelap') {
+      document.body.classList.add('dark-mode');
+    }
+
+
+    
+    const btnMenu = document.getElementById('btn-menu');
+    const btnTutup = document.getElementById('btn-tutup');
+    const sidebar = document.getElementById('sidebar');
+    const overlay = document.getElementById('overlay');
+
+    btnMenu.addEventListener('click', function() {
+      sidebar.classList.add('terbuka');
+      overlay.classList.add('muncul');
+    });
+
+    btnTutup.addEventListener('click', function() {
+      sidebar.classList.remove('terbuka');
+      overlay.classList.remove('muncul');
+    });
+
+    overlay.addEventListener('click', function() {
+      sidebar.classList.remove('terbuka');
+      overlay.classList.remove('muncul');
+    });
+  </script>
+
+</body>
+</html>

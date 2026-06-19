@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toko TopUp</title>
+  <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+</head>
+<body>
+
+  <div class="app-container">
+    
+                <header class="header">
+      <button id="btn-menu" class="hamburger">☰</button>
+      
+      <h1 id="judul-header">Pilih Produk</h1>
+      
+      <label class="saklar-dark-mode" for="toggle-dark">
+        <input type="checkbox" id="toggle-dark">
+        <span class="slider">
+          <span class="ikon-matahari">☀️</span>
+          <span class="ikon-bulan">🌙</span>
+          <span class="bulatan"></span>
+        </span>
+      </label>
+    </header>
+
+
+    <div class="overlay" id="overlay"></div>
+
+    <nav class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <h3>Menu Toko</h3>
+        <button id="btn-tutup">✖</button>
+      </div>
+      <ul class="sidebar-menu">
+        <li><a href="index.html">🏠 Beranda</a></li>
+        <li><a href="cek_transaksi.html">🧾 Cek Transaksi</a></li>
+        <li><a href="cek_token.html">⚡ Cek Token</a></li>
+        <li><a href="login.html">👤 Login / Daftar</a></li>
+      </ul>
+    </nav>
+
+
+    <section class="section-card">
+      <h2>Pilih Kategori</h2>
+             <div class="grid-kategori">
+        
+        <div class="kardus-kategori" data-nama="DANA" data-tipe="Nomor HP">
+          <img src="dana.png" class="logo-kategori" alt="DANA">
+          <span class="nama-kategori">DANA</span>
+        </div>
+        
+        <div class="kardus-kategori" data-nama="GoPay" data-tipe="Nomor HP">
+          <img src="gopay.png" class="logo-kategori" alt="GoPay">
+          <span class="nama-kategori">GoPay</span>
+        </div>
+
+        <div class="kardus-kategori" data-nama="Mobile Legends" data-tipe="ID Game">
+          <img src="mlbb.png" class="logo-kategori" alt="MLBB">
+          <span class="nama-kategori">MLBB</span>
+        </div>
+
+        <div class="kardus-kategori" data-nama="Free Fire" data-tipe="ID Game">
+          <img src="free_fire.png" class="logo-kategori" alt="Free Fire">
+          <span class="nama-kategori">Free Fire</span>
+        </div>
+               <div class="kardus-kategori" data-nama="PUBGM" data-tipe="ID Game">
+          <img src="dana.png" class="logo-kategori" alt="PUBGM">
+          <span class="nama-kategori">PUBGM</span>
+        </div>
+        
+        <div class="kardus-kategori" data-nama="shopeePay" data-tipe="Nomor HP">
+          <img src="gopay.png" class="logo-kategori" alt="shopeePay">
+          <span class="nama-kategori">shopeePay</span>
+        </div>
+
+        <div class="kardus-kategori" data-nama="Clash of Clan" data-tipe="ID Game">
+          <img src="mlbb.png" class="logo-kategori" alt="Clash of Clan">
+          <span class="nama-kategori">Clash of Clan</span>
+        </div>
+
+        <div class="kardus-kategori" data-nama="OVO" data-tipe="Nomor HP">
+          <img src="free_fire.png" class="logo-kategori" alt="OVO">
+          <span class="nama-kategori">OVO</span>
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="section-card">
+      <h2 id="label-tujuan">Masukkan Nomor Tujuan</h2>
+      <input type="tel" class="input-hp" placeholder="Pilih kategori terlebih dahulu...">
+    </section>
+
+    <section class="section-card">
+      <h2>Pilih Nominal</h2>
+      <div class="grid-nominal">
+        <div class="kardus-nominal" data-harga="20500">
+          <span class="harga-utama">Item 1</span>
+          <span class="harga-jual">Rp 20.500</span>
+        </div>
+        <div class="kardus-nominal" data-harga="30500">
+          <span class="harga-utama">Item 2</span>
+          <span class="harga-jual">Rp 30.500</span>
+        </div>
+        <div class="kardus-nominal" data-harga="40500">
+          <span class="harga-utama">Item 3</span>
+          <span class="harga-jual">Rp 40.500</span>
+        </div>
+        <div class="kardus-nominal" data-harga="50500">
+          <span class="harga-utama">Item 4</span>
+          <span class="harga-jual">Rp 50.500</span>
+        </div>
+        <div class="kardus-nominal" data-harga="40500">
+          <span class="harga-utama">Item 3</span>
+          <span class="harga-jual">Rp 40.500</span>
+        </div>
+        <div class="kardus-nominal" data-harga="50500">
+          <span class="harga-utama">Item 4</span>
+          <span class="harga-jual">Rp 50.500</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Pilih Pembayaran</h2>
+      <div class="grid-pembayaran">
+        <div class="kardus-bayar">
+          <span class="nama-bayar">QRIS (Otomatis)</span>
+        </div>
+        <div class="kardus-bayar">
+          <span class="nama-bayar">GoPay</span>
+        </div>
+        <div class="kardus-bayar">
+          <span class="nama-bayar">ShopeePay</span>
+        </div>
+      </div>
+    </section>
+    <section class="section-card info-toko">
+      <h2>Mengapa TopUp di Sini?</h2>
+      <ul class="list-keunggulan">
+        <li>⚡ <strong>Proses Cepat:</strong> Detik itu beli, detik itu juga masuk!</li>
+        <li>🛡️ <strong>Aman Terpercaya:</strong> Transaksi dijamin aman 100%.</li>
+        <li>🎧 <strong>Layanan 24/7:</strong> Sistem otomatis kapan pun kamu butuh.</li>
+      </ul>
+    </section>
+
+    <footer class="footer-toko">
+      
+      <div class="sosmed-container">
+        <a href="#" class="sosmed-link"> <i class="fab fa-instagram"></i>Instagram</a>
+        <a href="#" class="sosmed-link"><i class="fab fa-facebook"></i> Facebook</a>
+        <a href="#" class="sosmed-link"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+      </div>
+
+      <div class="logo-dukungan">
+        <span class="badge-logo">QRIS</span>
+        <span class="badge-logo">GoPay</span>
+        <span class="badge-logo">DANA</span>
+        <span class="badge-logo">ShopeePay</span>
+        <span class="badge-logo">BCA</span>
+      </div>
+
+      <p class="copyright">© 2026 Toko TopUp. All rights reserved.</p>
+    </footer>
+
+        <button class="btn-chatbot" id="btn-chatbot">
+      🤖
+    </button>
+    <div class="chatbot-window" id="chatbot-window">
+      <div class="chat-header">
+        <h3>🤖 Asisten AI</h3>
+        <button id="btn-tutup-chat">✖</button>
+      </div>
+      
+      <div class="chat-body" id="chat-body">
+        <div class="pesan-ai">Halo! Ada yang bisa kubantu terkait top-up hari ini?</div>
+      </div>
+      
+      <div class="chat-footer">
+        <input type="text" id="input-chat" placeholder="Ketik pesan...">
+        <button id="btn-kirim-chat">➤</button>
+      </div>
+    </div>
+
+
+  </div> 
+  <div class="bottom-bar">
+    <div class="total-belanja">
+      <span class="label-total">Total Bayar</span>
+      <span id="total-harga">Rp 0</span>
+    </div>
+    <button class="btn-beli">Beli Sekarang</button>
+  </div>
+
+  <div id="toast" class="toast">⚠️ Pesan error di sini</div>
+
+  <div class="modal-overlay" id="modal-struk">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>✅ Pesanan Dikonfirmasi</h3>
+        <button id="btn-tutup-modal">✖</button>
+      </div>
+      <div class="modal-body" id="teks-struk">
+        </div>
+      <button class="btn-beli" id="btn-lanjut-wa" style="width: 100%; margin-top: 15px; border-radius: 20px;">
+        Lanjut ke WhatsApp ➔
+      </button>
+    </div>
+  </div>
+
+  
+  <script>
+      // 1. DATABASE MINI PRODUK
+  const databaseProduk = {
+    "DANA": [
+      { item: "20.000 Saldo", hargaTxt: "Rp 21.000", hargaInt: 21000 },
+      { item: "50.000 Saldo", hargaTxt: "Rp 51.500", hargaInt: 51500 },
+      { item: "100.000 Saldo", hargaTxt: "Rp 101.500", hargaInt: 101500 },
+      { item: "120.000 Saldo", hargaTxt: "Rp 121.500", hargaInt: 121500 },
+      { item: "150.000 Saldo", hargaTxt: "Rp 151.500", hargaInt: 151500 },
+      { item: "200.000 Saldo", hargaTxt: "Rp 201.500", hargaInt: 201500 },
+      { item: "250.000 Saldo", hargaTxt: "Rp 251.500", hargaInt: 251500 },
+      { item: "300.000 Saldo", hargaTxt: "Rp 301.500", hargaInt: 301500 },
+      { item: "350.000 Saldo", hargaTxt: "Rp 351.500", hargaInt: 351500 },
+      { item: "400.000 Saldo", hargaTxt: "Rp 401.500", hargaInt: 401500 },
+      { item: "500.000 Saldo", hargaTxt: "Rp 501.500", hargaInt: 501500 },
+      { item: "1000.000 Saldo", hargaTxt: "Rp 1001.500", hargaInt: 1001500 }
+    ],
+    "GoPay": [
+      { item: "20.000 GoPay", hargaTxt: "Rp 21.000", hargaInt: 21000 },
+      { item: "50.000 GoPay", hargaTxt: "Rp 51.500", hargaInt: 51500 },
+      { item: "100.000 GoPay", hargaTxt: "Rp 101.500", hargaInt: 101500 },
+      { item: "120.000 GoPay", hargaTxt: "Rp 121.500", hargaInt: 121500 },
+      { item: "150.000 GoPay", hargaTxt: "Rp 151.500", hargaInt: 151500 },
+      { item: "200.000 GoPay", hargaTxt: "Rp 201.500", hargaInt: 201500 },
+      { item: "250.000 GoPay", hargaTxt: "Rp 251.500", hargaInt: 251500 },
+      { item: "300.000 GoPay", hargaTxt: "Rp 301.500", hargaInt: 301500 },
+      { item: "350.000 GoPay", hargaTxt: "Rp 351.500", hargaInt: 351500 },
+      { item: "400.000 GoPay", hargaTxt: "Rp 401.500", hargaInt: 401500 },
+      { item: "500.000 GoPay", hargaTxt: "Rp 501.500", hargaInt: 501500 },
+      { item: "1000.000 GoPay", hargaTxt: "Rp 1001.500", hargaInt: 1001500 }
+    ],
+    "Mobile Legends": [
+      { item: "86 Diamonds", hargaTxt: "Rp 20.000", hargaInt: 20000 },
+      { item: "172 Diamonds", hargaTxt: "Rp 40.000", hargaInt: 40000 },
+      { item: "257 Diamonds", hargaTxt: "Rp 60.000", hargaInt: 60000 },
+      { item: "706 Diamonds", hargaTxt: "Rp 160.000", hargaInt: 160000 }
+    ],
+    "Free Fire": [
+      { item: "70 Diamonds", hargaTxt: "Rp 10.000", hargaInt: 10000 },
+      { item: "140 Diamonds", hargaTxt: "Rp 20.000", hargaInt: 20000 },
+      { item: "355 Diamonds", hargaTxt: "Rp 50.000", hargaInt: 50000 }
+    ],
+    "PUBGM": [
+      { item: "75 Diamonds", hargaTxt: "Rp 21.000", hargaInt: 21000 },
+      { item: "105 Diamonds", hargaTxt: "Rp 51.500", hargaInt: 51500 },
+      { item: "125 Diamonds", hargaTxt: "Rp 101.500", hargaInt: 101500 },
+      { item: "175 Diamonds", hargaTxt: "Rp 121.500", hargaInt: 121500 },
+      { item: "205 Diamonds", hargaTxt: "Rp 151.500", hargaInt: 151500 },
+      { item: "250 Diamonds", hargaTxt: "Rp 201.500", hargaInt: 201500 },
+      { item: "305 Diamonds", hargaTxt: "Rp 251.500", hargaInt: 251500 },
+      { item: "355 Diamonds", hargaTxt: "Rp 301.500", hargaInt: 301500 },
+      { item: "405 Diamonds", hargaTxt: "Rp 351.500", hargaInt: 351500 },
+      { item: "475 Diamonds", hargaTxt: "Rp 401.500", hargaInt: 401500 },
+      { item: "600 Diamonds", hargaTxt: "Rp 501.500", hargaInt: 501500 },
+      { item: "800 Diamonds", hargaTxt: "Rp 1001.500", hargaInt: 1001500 }
+    ],
+    "shopeePay": [
+      { item: "20.000 Saldo", hargaTxt: "Rp 21.000", hargaInt: 21000 },
+      { item: "50.000 Saldo", hargaTxt: "Rp 51.000", hargaInt: 51000 },
+      { item: "100.000 Saldo", hargaTxt: "Rp 101.500", hargaInt: 101500 },
+      { item: "120.000 Saldo", hargaTxt: "Rp 121.500", hargaInt: 121500 },
+      { item: "150.000 Saldo", hargaTxt: "Rp 151.500", hargaInt: 151500 },
+      { item: "200.000 Saldo", hargaTxt: "Rp 201.500", hargaInt: 201500 }
+    ],
+    "Clash of Clan": [
+      { item: "86 Gems", hargaTxt: "Rp 20.000", hargaInt: 20000 },
+      { item: "172 Gems", hargaTxt: "Rp 40.000", hargaInt: 40000 },
+      { item: "257 Gems", hargaTxt: "Rp 60.000", hargaInt: 60000 },
+      { item: "706 Gems", hargaTxt: "Rp 160.000", hargaInt: 160000}
+    ],
+    "OVO": [
+      { item: "70 Diamonds", hargaTxt: "Rp 10.000", hargaInt: 10000},
+      { item: "140 Diamonds", hargaTxt: "Rp 20.000", hargaInt: 20000 },
+      { item: "355 Diamonds", hargaTxt: "Rp 50.000", hargaInt: 50000 }
+    ],
+  };
+
+
+// ==========================================
+  // 2. KUMPULKAN ELEMEN HTML PENTING
+  // ==========================================
+  const kotakKategori = document.querySelectorAll('.kardus-kategori');
+  const kotakBayar = document.querySelectorAll('.kardus-bayar');
+  const btnBeli = document.querySelector('.btn-beli');
+  
+  const teksTotalHarga = document.getElementById('total-harga');
+  const judulHeader = document.getElementById('judul-header');
+  const labelTujuan = document.getElementById('label-tujuan');
+  const inputHp = document.querySelector('.input-hp');
+  const gridNominal = document.querySelector('.grid-nominal');
+
+  // ALAT BANTU POP-UP MODERN
+  const toast = document.getElementById('toast');
+  const modalStruk = document.getElementById('modal-struk');
+  const teksStruk = document.getElementById('teks-struk');
+  const btnTutupModal = document.getElementById('btn-tutup-modal');
+  const btnLanjutWa = document.getElementById('btn-lanjut-wa');
+
+  // ==========================================
+  // 3. LOGIKA POP-UP MODERN
+  // ==========================================
+  function tampilkanToast(pesan) {
+    toast.innerText = pesan;
+    toast.classList.add('muncul');
+    setTimeout(() => { toast.classList.remove('muncul'); }, 3000);
+  }
+
+  btnTutupModal.addEventListener('click', () => modalStruk.classList.remove('aktif'));
+  modalStruk.addEventListener('click', (e) => {
+    if (e.target === modalStruk) modalStruk.classList.remove('aktif');
+  });
+
+  // ==========================================
+  // 4. LOGIKA PILIHAN PRODUK (KATEGORI & NOMINAL)
+  // ==========================================
+  function tampilkanNominal(namaKategori) {
+    gridNominal.innerHTML = '';
+    teksTotalHarga.innerText = 'Rp 0';
+    
+    const daftarBarang = databaseProduk[namaKategori];
+
+    if (daftarBarang) {
+      daftarBarang.forEach(data => {
+        const divKardus = document.createElement('div');
+        divKardus.className = 'kardus-nominal';
+        divKardus.setAttribute('data-harga', data.hargaInt);
+        
+        divKardus.innerHTML = `
+          <span class="harga-utama">${data.item}</span>
+          <span class="harga-jual">${data.hargaTxt}</span>
+        `;
+
+        divKardus.addEventListener('click', function() {
+          const semuaKardus = document.querySelectorAll('.kardus-nominal');
+          semuaKardus.forEach(k => k.classList.remove('active'));
+          this.classList.add('active');
+          
+          const hargaFormat = parseInt(data.hargaInt).toLocaleString('id-ID');
+          teksTotalHarga.innerText = `Rp ${hargaFormat}`;
+        });
+
+        gridNominal.appendChild(divKardus);
+      });
+    } else {
+      gridNominal.innerHTML = '<p style="text-align:center; color:#7a8c99;">Pilih kategori di atas dulu ya!</p>';
+    }
+  }
+
+  tampilkanNominal(''); // Kosongkan saat pertama kali dibuka
+
+  kotakKategori.forEach(kotak => {
+    kotak.addEventListener('click', function() {
+      kotakKategori.forEach(k => k.classList.remove('active'));
+      this.classList.add('active');
+      
+      const nama = this.getAttribute('data-nama');
+      const tipe = this.getAttribute('data-tipe');
+      
+      judulHeader.innerText = `TopUp ${nama}`;
+      labelTujuan.innerText = `Masukkan ${tipe}`;
+      inputHp.placeholder = `Ketik ${tipe} di sini...`;
+
+      tampilkanNominal(nama);
+    });
+  });
+
+  // ==========================================
+  // 5. MENGATUR KLIK KOTAK BAYAR (YANG SEMPAT HILANG)
+  // ==========================================
+  kotakBayar.forEach(kotak => {
+    kotak.addEventListener('click', function() {
+      // Hapus warna biru dari semua kotak bayar
+      kotakBayar.forEach(k => k.classList.remove('active'));
+      // Tambahkan warna biru ke kotak yang diklik
+      this.classList.add('active');
+    });
+  });
+
+  // ==========================================
+  // 6. SATPAM TOMBOL BELI (VERSI MODERN)
+  // ==========================================
+  btnBeli.addEventListener('click', function() {
+    const kategoriTerpilih = document.querySelector('.kardus-kategori.active');
+    if (!kategoriTerpilih) return tampilkanToast('⚠️ Pilih Kategori Produk dulu!');
+
+    if (inputHp.value === '') {
+      const tipe = kategoriTerpilih.getAttribute('data-tipe');
+      inputHp.focus();
+      return tampilkanToast(`⚠️ Jangan lupa isi ${tipe}!`);
+    }
+
+    const nominalTerpilih = document.querySelector('.kardus-nominal.active');
+    if (!nominalTerpilih) return tampilkanToast('⚠️ Pilih nominal produk dulu!');
+
+    const bayarTerpilih = document.querySelector('.kardus-bayar.active');
+    if (!bayarTerpilih) return tampilkanToast('⚠️ Pilih metode pembayaran dulu!');
+
+    // Ambil Data
+    const produk = kategoriTerpilih.getAttribute('data-nama');
+    const nomorTujuan = inputHp.value;
+    const nominal = nominalTerpilih.querySelector('.harga-utama').innerText;
+    const hargaFinal = nominalTerpilih.getAttribute('data-harga');
+    const namaMetode = bayarTerpilih.innerText.trim();
+    const hargaFormat = parseInt(hargaFinal).toLocaleString('id-ID');
+
+    // Desain Isi Struk
+    teksStruk.innerHTML = `
+      <div style="display: flex; justify-content: space-between;"><span>Produk:</span> <strong>${produk}</strong></div>
+      <div style="display: flex; justify-content: space-between;"><span>Tujuan:</span> <strong>${nomorTujuan}</strong></div>
+      <div style="display: flex; justify-content: space-between;"><span>Item:</span> <strong>${nominal}</strong></div>
+      <div style="display: flex; justify-content: space-between;"><span>Metode:</span> <strong>${namaMetode}</strong></div>
+      <hr style="margin: 15px 0; border: 0; border-top: 1px dashed var(--border-color);">
+      <div style="display: flex; justify-content: space-between; align-items: center;">
+        <span>Total Bayar:</span> 
+        <strong style="color: var(--primary-color); font-size: 18px;">Rp ${hargaFormat}</strong>
+      </div>
+    `;
+
+    // Munculkan Modal Struk
+    modalStruk.classList.add('aktif');
+
+    // KLIK LANJUT KE WHATSAPP
+    btnLanjutWa.onclick = function() {
+      const nomorWA = "6289643521947"; // GANTI NOMORMU DI SINI
+      const pesanWA = `Halo Admin, saya mau pesanan baru nih! 🛒\n\n*Kategori:* ${produk}\n*Tujuan:* ${nomorTujuan}\n*Item:* ${nominal}\n*Metode Bayar:* ${namaMetode}\n*Total Bayar:* Rp ${hargaFormat}\n\nMohon info rekening/QRIS untuk pembayarannya ya.`;
+      
+      window.open(`https://api.whatsapp.com/send?phone=${nomorWA}&text=${encodeURIComponent(pesanWA)}`, '_blank');
+    };
+  });
+    
+    
+  // ==========================================
+  // LOGIKA SIDEBAR NAVIGASI
+  // ==========================================
+  const btnMenu = document.getElementById('btn-menu');
+  const btnTutup = document.getElementById('btn-tutup');
+  const sidebar = document.getElementById('sidebar');
+  const overlay = document.getElementById('overlay');
+
+  // Kalau hamburger diklik -> Buka Sidebar & Gelapkan Latar
+  btnMenu.addEventListener('click', function() {
+    sidebar.classList.add('terbuka');
+    overlay.classList.add('muncul');
+  });
+
+  // Kalau tanda X diklik -> Tutup Sidebar
+  btnTutup.addEventListener('click', function() {
+    sidebar.classList.remove('terbuka');
+    overlay.classList.remove('muncul');
+  });
+
+  // Kalau area gelap di luar sidebar diklik -> Tutup juga
+  overlay.addEventListener('click', function() {
+    sidebar.classList.remove('terbuka');
+    overlay.classList.remove('muncul');
+  });
+
+  // ==========================================
+  // LOGIKA SAKLAR DARK MODE (DENGAN MEMORI PERMANEN)
+  // ==========================================
+  const toggleDark = document.getElementById('toggle-dark');
+  const body = document.body;
+
+  // 1. CEK BUKU CATATAN (MEMORI) SAAT WEBSITE PERTAMA DIBUKA
+  const temaTersimpan = localStorage.getItem('tema-toko');
+  
+  // Jika di memori tertulis 'gelap', langsung nyalakan lampu malam!
+  if (temaTersimpan === 'gelap') {
+    body.classList.add('dark-mode');
+    toggleDark.checked = true; // Geser saklar otomatis ke kanan
+  }
+
+  // 2. TULIS KE BUKU CATATAN SAAT SAKLAR DIGESER
+  toggleDark.addEventListener('change', function() {
+    if (this.checked) {
+      body.classList.add('dark-mode');
+      // Simpan memori: Tema Gelap
+      localStorage.setItem('tema-toko', 'gelap'); 
+    } else {
+      body.classList.remove('dark-mode');
+      // Simpan memori: Tema Terang
+      localStorage.setItem('tema-toko', 'terang'); 
+    }
+  });
+
+  // ==========================================
+  // LOGIKA CHATBOT AI
+  // ==========================================
+  const btnChatbot = document.getElementById('btn-chatbot');
+  const chatbotWindow = document.getElementById('chatbot-window');
+  const btnTutupChat = document.getElementById('btn-tutup-chat');
+  const btnKirimChat = document.getElementById('btn-kirim-chat');
+  const inputChat = document.getElementById('input-chat');
+  const chatBody = document.getElementById('chat-body');
+
+  // Buka Chatbot saat robot diklik
+  btnChatbot.addEventListener('click', function() {
+    chatbotWindow.classList.add('terbuka');
+  });
+
+  // Tutup Chatbot saat tanda X diklik
+  btnTutupChat.addEventListener('click', function() {
+    chatbotWindow.classList.remove('terbuka');
+  });
+
+  // Fungsi untuk mengirim pesan
+  function kirimPesan() {
+    const teks = inputChat.value.trim();
+    if (teks === '') return; // Jangan kirim kalau kosong
+
+    // 1. Munculkan balon pesan dari User
+    const divUser = document.createElement('div');
+    divUser.className = 'pesan-user';
+    divUser.innerText = teks;
+    chatBody.appendChild(divUser);
+
+    // Bersihkan kolom ketik & scroll ke bawah
+    inputChat.value = '';
+    chatBody.scrollTop = chatBody.scrollHeight;
+
+    // 2. Balasan otomatis dari AI (Muncul setelah 1 detik)
+    setTimeout(() => {
+      const divAI = document.createElement('div');
+      divAI.className = 'pesan-ai';
+      divAI.innerText = "Fitur AI Live Chat sedang dalam masa optimalisasi. Untuk pertanyaan mendesak, silakan langsung pesan via WhatsApp ya! 🚀";
+      chatBody.appendChild(divAI);
+      chatBody.scrollTop = chatBody.scrollHeight;
+    }, 1000);
+  }
+
+  // Kirim saat tombol panah diklik
+  btnKirimChat.addEventListener('click', kirimPesan);
+
+  // Kirim saat tombol 'Enter' di keyboard ditekan
+  inputChat.addEventListener('keypress', function(e) {
+    if (e.key === 'Enter') {
+      kirimPesan();
+    }
+  });
+
+
+  </script>
+
+</body>
+</html>
